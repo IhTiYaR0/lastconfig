@@ -1,0 +1,63 @@
+.bar_item_box_visible.clock {
+  //border-radius: 100px;
+}
+
+.bar_item_box_visible.volume {
+  border-radius: 0px 4px 4px 0px;
+  padding-right: 16px;
+}
+
+.bar_item_box_visible.workspaces {
+  border-radius: 4px 0px 0px 4px;
+}
+
+.bar_item_box_visible.notifications {
+  border-radius: 0px 4px 4px 0px;
+}
+
+.bar_item_box_visible.battery {
+  //border-radius: 100px;
+}
+
+.bar_item_box_visible.bluetooth {
+ // border-radius: 100px;
+}
+
+.bar_item_box_visible.network {
+  //border-radius: 100px;
+}
+
+.bar_item_box_visible.media {
+  border-radius: 0px 4px 4px 0px;
+}
+
+.bar_item_box_visible.dashboard {
+  border-radius: 4px 0px 0px 4px;
+}
+
+.bar_item_box_visible.systray {
+  border-radius: 4px;
+  margin-left: 6px;
+}
+.bar_item_box_visible.kblayout {
+  border-radius: 4px 0px 0px 4px;
+  padding-left: 16px;
+}
+.bar_item_box_visible.clock:hover,
+.bar_item_box_visible.volume:hover,
+.bar_item_box_visible.workspaces:hover,
+.bar_item_box_visible.notifications:hover,
+.bar_item_box_visible.battery:hover,
+.bar_item_box_visible.bluetooth:hover,
+.bar_item_box_visible.network:hover,
+.bar_item_box_visible.media:hover,
+.bar_item_box_visible.dashboard:hover,
+.bar_item_box_visible.systray:hover,
+.bar_item_box_visible.kblayout:hover,
+.bar_item_box_visible.clock:hover,
+.bar_item_box_visible.dashboard:hover,
+.bar_item_box_visible.systray:hover,
+.bar_item_box_visible.kblayout:hover {
+  //border-radius: 100px;
+  background-color: #383c4e;
+}

@@ -1,0 +1,137 @@
+{
+  "bar.customModules.storage.paths": [
+    "/"
+  ],
+  "theme.bar.location": "top",
+  "theme.font.size": "13px",
+  "theme.bar.buttons.style": "default",
+  "theme.bar.buttons.opacity": 100,
+  "theme.bar.background": "#11111b",
+  "theme.bar.transparent": true,
+  "theme.bar.opacity": 55,
+  "theme.bar.buttons.monochrome": false,
+  "bar.autoHide": "fullscreen",
+  "theme.bar.floating": false,
+  "bar.layouts": {
+    "0": {
+      "left": [
+        "workspaces",
+        "media",
+        "systray"
+      ],
+      "middle": [
+        "dashboard",
+        "clock",
+        "notifications"
+      ],
+      "right": [
+        "kbinput",
+        "bluetooth",
+        "network",
+        "battery",
+        "volume"
+      ]
+    },
+    "1": {
+      "left": [
+        "dashboard",
+        "workspaces",
+        "windowtitle"
+      ],
+      "middle": [
+        "media"
+      ],
+      "right": [
+        "volume",
+        "clock",
+        "keyboard",
+        "notifications"
+      ]
+    },
+    "2": {
+      "left": [
+        "dashboard",
+        "workspaces",
+        "windowtitle"
+      ],
+      "middle": [
+        "media"
+      ],
+      "right": [
+        "volume",
+        "clock",
+        "keyboard",
+        "notifications"
+      ]
+    }
+  },
+  "theme.bar.border.width": "0.15em",
+  "theme.bar.buttons.borderSize": "0.1em",
+  "theme.bar.buttons.separator.margins": "0.15em",
+  "theme.bar.outer_spacing": "0px",
+  "theme.bar.buttons.y_margins": "0.0em",
+  "theme.bar.buttons.spacing": "0px",
+  "theme.bar.buttons.padding_x": "10px",
+  "theme.bar.buttons.padding_y": "1px",
+  "theme.bar.margin_sides": "0.5em",
+  "theme.bar.border.location": "none",
+  "theme.bar.shadowMargins": "0px 0px 0px 0px",
+  "theme.osd.opacity": 15,
+  "notifications.position": "top right",
+  "theme.bar.buttons.radius": "0.0em",
+  "theme.bar.layer": "top",
+  "theme.bar.margin_top": "0px",
+  "menus.clock.time.military": true,
+  "menus.clock.time.hideSeconds": true,
+  "menus.clock.weather.unit": "metric",
+  "menus.clock.weather.enabled": false,
+  "theme.bar.buttons.clock.enableBorder": false,
+  "bar.clock.showTime": true,
+  "bar.clock.format": "%d %b %H:%M ",
+  "bar.clock.icon": "",
+  "theme.font.name": "JetBrainsMonoNL Nerd Font",
+  "theme.font.label": "JetBrainsMonoNL Nerd Font Ultra-Bold",
+  "theme.font.style": "normal",
+  "menus.transition": "crossfade",
+  "tear": false,
+  "theme.bar.menus.monochrome": false,
+  "wallpaper.pywal": true,
+  "wallpaper.enable": false,
+  "wallpaper.image": "",
+  "theme.bar.menus.opacity": 100,
+  "theme.bar.menus.menu.notifications.scaling": 90,
+  "theme.bar.menus.menu.dashboard.scaling": 90,
+  "theme.bar.menus.popover.scaling": 90,
+  "theme.tooltip.scaling": 90,
+  "theme.bar.menus.menu.clock.scaling": 90,
+  "theme.bar.menus.menu.battery.scaling": 90,
+  "theme.bar.menus.menu.bluetooth.scaling": 90,
+  "theme.bar.menus.menu.network.scaling": 90,
+  "theme.bar.menus.menu.volume.scaling": 90,
+  "theme.bar.menus.menu.media.scaling": 90,
+  "theme.bar.menus.menu.dashboard.confirmation_scaling": 90,
+  "bar.launcher.icon": "",
+  "theme.font.weight": 900,
+  "bar.launcher.autoDetectIcon": false,
+  "theme.matugen": false,
+  "theme.bar.buttons.dashboard.icon": "#3584e4",
+  "theme.matugen_settings.mode": "dark",
+  "theme.bar.menus.menu.dashboard.profile.name": "#1c71d8",
+  "theme.bar.menus.menu.media.background.color": "#11111b",
+  "theme.bar.buttons.workspaces.active": "#ffffff",
+  "theme.bar.buttons.workspaces.occupied": "#3d3846",
+  "theme.bar.buttons.clock.text": "#ffffff",
+  "theme.notification.scaling": 100,
+  "scalingPriority": "hyprland",
+  "theme.osd.enable": true,
+  "theme.osd.border.size": "0em",
+  "menus.dashboard.directories.enabled": false,
+  "menus.dashboard.shortcuts.enabled": true,
+  "menus.dashboard.stats.enable_gpu": true,
+  "menus.dashboard.controls.enabled": true,
+  "menus.dashboard.stats.enabled": true,
+  "menus.clock.weather.location": "Shymkent",
+  "theme.bar.enableShadow": false,
+  "theme.bar.border_radius": "0.4em",
+  "theme.bar.margin_bottom": "-1px"
+}

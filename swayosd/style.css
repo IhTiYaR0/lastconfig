@@ -1,0 +1,11 @@
+window {
+  background: rgba(5, 10, 8, 0.8);
+  border-radius: 12px;
+  border: 1px solid rgba(61, 90, 255, 0.6);
+}
+
+label {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}

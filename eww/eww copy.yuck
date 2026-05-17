@@ -1,0 +1,22 @@
+;; Вертикальные часы без секунд
+
+(defpoll hour :interval "1s" "date +'%H'")
+(defpoll min :interval "1s"  "date +'%M'")
+
+(defwindow clock
+  :monitor 0
+  :stacking "bottom"
+  :windowtype "dock"
+  :geometry
+    (geometry
+      :x "5%"
+      :y "5%"
+      :anchor "top left"
+      :width "100px"
+      :height "200px")
+  (box
+    :orientation "vertical"   ;; делает элементы сверху вниз
+    :halign "start"
+    :valign "start"
+    (label :text hour)       ;; часы
+    (label :text min)))      ;; минуты

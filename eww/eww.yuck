@@ -1,0 +1,22 @@
+;; ~/.config/eww/eww.yuck
+
+(defpoll clock_time :interval "1s"
+  "date +'%H:%M'")
+
+
+
+(defwindow clock
+  :monitor 0
+  :stacking "bottom"
+  :windowtype "dock"
+  :geometry
+    (geometry
+      :x "5%"
+      :y "5%"
+      :anchor "top left"
+      :width "200px"
+      :height "60px")
+  (box
+    :halign "start"
+    :valign "start"
+    (label :text clock_time)))

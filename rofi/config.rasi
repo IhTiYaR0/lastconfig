@@ -1,0 +1,45 @@
+configuration {
+    //show-icons:      true;
+    display-drun:    "🔍";
+    drun-display-format: "{name}";
+    font: "JetBrainsMono Nerd Font 11"; /* Убедись, что шрифт установлен */
+
+    me-select-entry: "MousePrimary";
+    me-accept-entry: "MouseDPrimary";
+    
+    /* Сама логика прокрутки */
+    mouse-wheel-up: "ScrollUp";
+    mouse-wheel-down: "ScrollDown";
+}
+
+/* Это подключает выбранную тему из коллекции */
+@theme "~/.config/rofi/themes/rounded-green-dark.rasi"
+
+/* А здесь мы ПЕРЕОПРЕДЕЛЯЕМ размер иконок, чтобы не править файлы темы */
+element-icon {
+    size: 2.5em;
+}
+
+
+window {
+    /* 1. Указываем положение на экране (8 — это низ центр) */
+    location:       south; 
+    
+    /* 2. Указываем, какой частью окно "прилипает" к этой точке */
+    anchor:         south; 
+    
+    /* 3. Отступ от края экрана (чтобы не прилипало вплотную к бару) */
+    y-offset:       0px; 
+    border-radius:    12px 12px 0px 0px;
+
+    //width:            15%;
+    
+    /* Ширина окна */
+}
+
+
+listview {
+    //lines:      6;         /* Чем больше число, тем выше будет окно */
+    //fixed-height: true;      /* Важно: окно не будет сжиматься, если ты ничего не ищешь */
+    //columns:    1;
+}
